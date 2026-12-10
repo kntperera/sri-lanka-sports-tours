@@ -1,0 +1,35 @@
+{
+  "artboards": [
+    {
+      "file": "Main-Rustic.dc.html",
+      "x": 0,
+      "y": 8240,
+      "w": 1360,
+      "h": 7600,
+      "title": "Website, wood and paper",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Main-Photo.dc.html",
+      "x": 1440,
+      "y": 8240,
+      "w": 1360,
+      "h": 8000,
+      "title": "Website, photo style",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Photo.dc.html",
+      "x": 2880,
+      "y": 8240,
+      "w": 640,
+      "h": 480,
+      "title": "Photo frame (shared)"
+    }
+  ],
+  "launch": {
+    "view": "canvas"
+  }
+}
