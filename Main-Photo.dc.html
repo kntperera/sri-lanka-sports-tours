@@ -399,6 +399,13 @@ class Component extends DCLogic {
   constructor(...args) {
     super(...args);
     this.state = { days: 10, hero: 0, picked: { match1: true, ayurveda: true, sigiriya: true } };
+    this.heroTimer = setInterval(() => {
+      this.setState({ hero: (this.state.hero + 1) % 3 });
+    }, 5000);
+  }
+
+  componentWillUnmount() {
+    clearInterval(this.heroTimer);
   }
 
   renderVals() {
@@ -448,9 +455,9 @@ class Component extends DCLogic {
       { id: 'bbq', cat: 'taste', h: 1, photo: '', pos: 'center', region: 'The coast', title: 'Beach barbecue', blurb: 'A team dinner on the sand.' }
     ];
     const HERO = [
-      { src: P.ground, alt: 'Aerial view of the Galle cricket ground beside the old fort at sunset' },
       { src: P.elephants, alt: 'Two elephants meeting in a lake at sunset' },
-      { src: P.train, alt: 'A blue train crossing a stone viaduct through misty hills' }
+      { src: P.train, alt: 'A blue train crossing a stone viaduct through misty hills' },
+      { src: P.ground, alt: 'Aerial view of the Galle cricket ground beside the old fort at sunset' }
     ];
     const st = this.state;
     const label = (h) => (h === 1 ? 'About half a day' : h === 2 ? 'About a day' : 'About ' + (h / 2) + ' days');
