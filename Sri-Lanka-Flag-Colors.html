@@ -1,0 +1,560 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Island XI Tours, photo style</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&amp;family=Open+Sans:wght@400;600;700&amp;family=Oswald:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF;color:#2B2B2B;font-family:'Open Sans',system-ui,sans-serif;line-height:1.65}
+h1,h2,h3,h4{font-family:'Oswald',Impact,sans-serif;font-weight:600;text-transform:uppercase;margin:0;letter-spacing:.02em;line-height:1.1}
+p{margin:0}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding-left:32px;padding-right:32px;box-sizing:border-box}
+.script{font-family:'Kaushan Script',cursive;font-weight:400;text-transform:none;letter-spacing:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 30px;border-radius:999px;font-family:'Oswald',sans-serif;font-weight:500;text-transform:uppercase;letter-spacing:.09em;font-size:15px;text-decoration:none;border:2px solid transparent;cursor:pointer;box-sizing:border-box}
+a.btn-g,button.btn-g{background:#8D153A;color:#FFFFFF;border-color:#8D153A}
+a.btn-g:hover,button.btn-g:hover{background:#00534E;border-color:#00534E}
+a.btn-w{border-color:#FFFFFF;color:#FFFFFF}
+a.btn-w:hover{background:#FFFFFF;color:#2B2B2B}
+a.btn-l{background:#FFFFFF;color:#00423D;border-color:#FFFFFF}
+a.btn-l:hover{background:#FFF1D6}
+.nav a.nl{font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.09em;font-size:14.5px;text-decoration:none;color:#FFFFFF;padding:10px 14px;min-height:44px;box-sizing:border-box;display:inline-flex;align-items:center}
+.nav a.nl:hover{color:#FFBE29}
+button:focus-visible,a:focus-visible{outline:3px solid #EB7400;outline-offset:2px}
+.tile{display:block;position:relative;width:100%;height:330px;padding:0;border:0;background:#DAD9D1;cursor:pointer;text-align:left;overflow:hidden;box-sizing:border-box;color:#FFFFFF}
+.tile:hover .tgrad{background:linear-gradient(180deg,rgba(0,0,0,0) 0,rgba(0,0,0,.9) 100%)}
+.chip{display:inline-block;padding:4px 13px;border:1.5px solid #B9B8AE;border-radius:999px;font-size:14.5px;color:#2B2B2B;background:#FFFFFF}
+.step{width:48px;height:48px;border-radius:50%;border:2px solid #2B2B2B;background:#FFFFFF;color:#2B2B2B;font-size:26px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0;font-family:'Open Sans',sans-serif}
+.step:hover{background:#2B2B2B;color:#FFFFFF}
+label{display:block;font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.07em;font-size:13.5px;font-weight:500;margin-bottom:6px;color:#2B2B2B}
+input,select,textarea{width:100%;box-sizing:border-box;min-height:48px;padding:11px 13px;font:inherit;font-size:16px;color:#2B2B2B;background:#FFFFFF;border:1.5px solid #9A9A90;border-radius:4px}
+input:focus,select:focus,textarea:focus{outline:3px solid #EB7400;outline-offset:1px;border-color:#2B2B2B}
+input[readonly]{background:#EFEFEA;color:#4A4A4A}
+textarea{min-height:100px;resize:vertical}
+.qa{background:#FFFFFF;padding:26px 28px;box-shadow:0 2px 10px rgba(0,0,0,.12)}
+</style>
+</helmet>
+
+<div style="position:relative;min-height:720px;background:#222222;overflow:hidden;color:#FFFFFF">
+  <dc-import name="Photo" fill="true" src="{{heroSrc}}" alt="{{heroAlt}}" pos="center" hint-size="100%,720px"></dc-import>
+  <div style="position:absolute;left:0;top:0;right:0;bottom:0;background:linear-gradient(90deg,rgba(0,0,0,.68) 0,rgba(0,0,0,.34) 55%,rgba(0,0,0,.12) 100%)"></div>
+  <div style="position:absolute;left:0;top:0;right:0;height:140px;background:linear-gradient(180deg,rgba(0,0,0,.55) 0,rgba(0,0,0,0) 100%)"></div>
+
+  <div class="wrap" style="position:relative;z-index:2">
+    <div class="nav" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding-top:24px">
+      <a href="#top" style="display:flex;align-items:center;gap:12px;text-decoration:none;color:#FFFFFF">
+        <svg width="46" height="46" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="none" stroke="#FFFFFF" stroke-width="3"></circle><rect x="21" y="20" width="4" height="26" fill="#FFFFFF"></rect><rect x="30" y="20" width="4" height="26" fill="#FFFFFF"></rect><rect x="39" y="20" width="4" height="26" fill="#FFFFFF"></rect><rect x="19" y="16" width="12" height="3" fill="#FFBE29"></rect><rect x="33" y="16" width="12" height="3" fill="#FFBE29"></rect></svg>
+        <span style="display:block;line-height:1"><span style="display:block;font-family:'Oswald',sans-serif;font-weight:700;font-size:25px;letter-spacing:.06em;text-transform:uppercase">Island XI</span><span style="display:block;font-family:'Oswald',sans-serif;font-weight:500;font-size:12px;letter-spacing:.22em;text-transform:uppercase;margin-top:4px;color:#FFBE29">Tours in Sri Lanka</span></span>
+      </a>
+      <div style="display:flex;flex-wrap:wrap;align-items:center;gap:0 4px">
+        <a class="nl" href="#build">Wishlist</a>
+        <a class="nl" href="#places">Places</a>
+        <a class="nl" href="#leadership">Leadership</a>
+        <a class="nl" href="#safety">Safety</a>
+        <a class="nl" href="#pricing">Pricing</a>
+        <a class="btn btn-g" href="#enquire" style="min-height:44px;padding:0 22px;margin-left:8px">Get a quote</a>
+      </div>
+    </div>
+
+    <div id="top" style="padding-top:96px;padding-bottom:120px;max-width:640px">
+      <p style="font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.2em;font-size:14px;color:#FFBE29">Tailor-made tours of Sri Lanka</p>
+      <h1 style="margin-top:18px;color:#FFFFFF;font-weight:700;line-height:1">
+        <span style="display:block;font-size:clamp(38px,6vw,58px)">Your team. Your days.</span>
+        <span class="script" style="display:block;font-size:clamp(56px,9.5vw,100px);margin-top:10px;line-height:1.1">Your Sri Lanka</span>
+      </h1>
+      <p style="font-size:18px;margin-top:26px;max-width:520px;color:#F2F2EC">Stay a long weekend or a month. Tell us roughly what you'd like, from matches to heritage to a rest by the sea, and we'll shape it with you.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:14px;margin-top:34px">
+        <a class="btn btn-g" href="#build">Start your wishlist</a>
+        <a class="btn btn-w" href="#places">Browse places</a>
+      </div>
+    </div>
+  </div>
+
+  <div style="position:absolute;left:0;right:0;bottom:14px;z-index:3;display:flex;justify-content:center;gap:2px">
+    <sc-for list="{{dots}}" as="d" hint-placeholder-count="3">
+      <button type="button" aria-label="{{d.label}}" aria-pressed="{{d.pressed}}" onClick="{{d.go}}" style="width:44px;height:44px;background:transparent;border:0;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0"><span style="display:block;width:13px;height:13px;border-radius:50%;border:2px solid #FFFFFF;background:{{d.bg}}"></span></button>
+    </sc-for>
+  </div>
+</div>
+
+<div style="background:#FFFFFF;border-bottom:1px solid #E4E3DC">
+  <div class="wrap" style="display:flex;flex-wrap:wrap;gap:24px 40px;padding-top:36px;padding-bottom:36px">
+    <div style="flex:1 1 260px;display:flex;gap:16px;align-items:flex-start"><span style="flex:0 0 auto;width:46px;height:46px;border-radius:50%;background:#8D153A;color:#FFFFFF;display:flex;align-items:center;justify-content:center;font-family:'Oswald',sans-serif;font-size:20px">1</span><div><h3 style="font-size:18px">Tell us what you like</h3><p style="font-size:15px;color:#4A4A4A;margin-top:4px">Pick roughly how long, and tick what catches your eye.</p></div></div>
+    <div style="flex:1 1 260px;display:flex;gap:16px;align-items:flex-start"><span style="flex:0 0 auto;width:46px;height:46px;border-radius:50%;background:#8D153A;color:#FFFFFF;display:flex;align-items:center;justify-content:center;font-family:'Oswald',sans-serif;font-size:20px">2</span><div><h3 style="font-size:18px">We shape a real plan</h3><p style="font-size:15px;color:#4A4A4A;margin-top:4px">We reply with a realistic plan and tell you what won't fit.</p></div></div>
+    <div style="flex:1 1 260px;display:flex;gap:16px;align-items:flex-start"><span style="flex:0 0 auto;width:46px;height:46px;border-radius:50%;background:#8D153A;color:#FFFFFF;display:flex;align-items:center;justify-content:center;font-family:'Oswald',sans-serif;font-size:20px">3</span><div><h3 style="font-size:18px">You confirm, we handle it</h3><p style="font-size:15px;color:#4A4A4A;margin-top:4px">A deposit confirms your dates. We look after the rest.</p></div></div>
+  </div>
+</div>
+
+<div id="build" style="background:#FFFFFF;padding-top:88px">
+  <div class="wrap" style="text-align:center">
+    <p class="script" style="font-size:clamp(44px,7vw,68px);color:#8D153A;line-height:1.1">Your wishlist</p>
+    <h2 style="font-size:clamp(28px,4vw,40px);margin-top:6px">Plan your trip, your way</h2>
+    <p style="font-size:17px;max-width:680px;margin:18px auto 0;color:#4A4A4A">This is not a booking and not a fixed plan. Choose roughly how long you'd like to stay, then tick what catches your eye in each section. We'll reply with a realistic plan.</p>
+    <p style="font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.14em;font-size:14px;color:#8D153A;margin-top:36px">Roughly how long?</p>
+    <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:14px 28px;margin-top:12px">
+      <div style="display:flex;align-items:center;gap:14px">
+        <button class="step" type="button" aria-label="One day fewer" onClick="{{dec}}">−</button>
+        <p style="font-family:'Oswald',sans-serif;text-transform:uppercase;font-size:44px;font-weight:600;min-width:160px;text-align:center;line-height:1" aria-live="polite">{{days}} {{dayWord}}</p>
+        <button class="step" type="button" aria-label="One day more" onClick="{{inc}}">+</button>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;justify-content:center">
+        <sc-for list="{{presets}}" as="p" hint-placeholder-count="4">
+          <button type="button" onClick="{{p.go}}" style="padding:0 18px;min-height:44px;border-radius:999px;font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.07em;font-size:14px;cursor:pointer;border:1.5px solid #2B2B2B;background:{{p.bg}};color:{{p.color}}">{{p.label}}</button>
+        </sc-for>
+      </div>
+    </div>
+    <p style="font-size:14.5px;color:#4A4A4A;margin-top:12px">A rough idea is fine. You can change it any time.</p>
+  </div>
+
+  <div style="margin-top:44px">
+    <sc-for list="{{rows}}" as="row" hint-placeholder-count="2">
+      <div style="background:{{row.bg}};padding:52px 0">
+        <div class="wrap" style="display:flex;flex-wrap:wrap;gap:28px 32px;align-items:flex-start">
+          <div style="flex:1 1 230px;max-width:290px;min-width:0">
+            <p class="script" style="font-size:56px;color:#8D153A;line-height:1.05">{{row.script}}</p>
+            <h3 style="font-size:24px;margin-top:4px">{{row.caps}}</h3>
+            <p style="font-size:15.5px;color:#4A4A4A;margin-top:12px">{{row.blurb}}</p>
+            <p style="font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.1em;font-size:13px;color:#8D153A;margin-top:14px;min-height:20px">{{row.pickedText}}</p>
+          </div>
+          <div style="flex:3 1 560px;min-width:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(180px,100%),1fr));gap:14px">
+            <sc-for list="{{row.items}}" as="item" hint-placeholder-count="4">
+              <button class="tile" type="button" onClick="{{item.toggle}}" aria-pressed="{{item.pressed}}">
+                <dc-import name="Photo" fill="true" src="{{item.photo}}" alt="" pos="{{item.pos}}" hint-size="100%,330px"></dc-import>
+                <span class="tgrad" style="position:absolute;left:0;right:0;bottom:0;top:30%;background:linear-gradient(180deg,rgba(0,0,0,0) 0,rgba(0,0,0,.84) 100%)"></span>
+                <span style="position:absolute;left:0;right:0;bottom:0;display:block;padding:14px 14px 16px">
+                  <strong style="display:block;font-family:'Oswald',sans-serif;text-transform:uppercase;font-weight:600;font-size:20px;line-height:1.12;letter-spacing:.02em">{{item.title}}</strong>
+                  <span style="display:block;font-size:13px;line-height:1.4;margin-top:6px;color:#F2F2EC">{{item.blurb}}</span>
+                  <span style="display:block;font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.09em;font-size:12px;margin-top:8px;color:#FFBE29">{{item.meta}}</span>
+                </span>
+                <sc-if value="{{item.selected}}" hint-placeholder-val="{{ false }}">
+                  <span style="position:absolute;left:0;top:0;right:0;bottom:0;border:5px solid #FFBE29;pointer-events:none"></span>
+                </sc-if>
+                <span style="position:absolute;top:10px;right:10px;width:34px;height:34px;border-radius:50%;box-sizing:border-box;display:flex;align-items:center;justify-content:center;border:2px solid #FFFFFF;background:{{item.dot}}">
+                  <sc-if value="{{item.selected}}" hint-placeholder-val="{{ false }}">
+                    <svg width="16" height="16" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 7.5l3 3 6-7" fill="none" stroke="#2B1A00" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+                  </sc-if>
+                </span>
+              </button>
+            </sc-for>
+          </div>
+        </div>
+      </div>
+    </sc-for>
+  </div>
+
+  <div style="background:#00534E;color:#FFFFFF;padding:60px 0">
+    <div class="wrap" style="display:flex;flex-wrap:wrap;gap:36px 56px;align-items:flex-start">
+      <div style="flex:1 1 320px;min-width:0">
+        <p class="script" style="font-size:52px;line-height:1.1">Your wishlist</p>
+        <p style="font-family:'Oswald',sans-serif;text-transform:uppercase;font-size:38px;font-weight:600;line-height:1.1;margin-top:6px;color:#FFBE29">Roughly {{days}} {{dayWord}}</p>
+        <p style="font-size:15.5px;color:#FFF1D6;margin-top:6px">{{countText}}</p>
+        <sc-if value="{{hasNote}}" hint-placeholder-val="{{ false }}">
+          <p style="font-size:15px;line-height:1.55;color:#FFE9B8;margin-top:16px;border-left:3px solid #FFBE29;padding-left:14px">{{noteText}}</p>
+        </sc-if>
+        <div style="margin-top:26px"><a class="btn btn-l" href="#enquire">Send my wishlist</a></div>
+        <p style="font-size:14px;color:#FFF1D6;margin-top:14px">Not a booking. We'll talk it through and send a quote. Two things in one day, in different places? We'll tell you honestly what is realistic.</p>
+      </div>
+      <div style="flex:1 1 380px;min-width:0">
+        <sc-if value="{{empty}}" hint-placeholder-val="{{ true }}">
+          <p style="font-size:16px;color:#FFF1D6;border-top:1px solid rgba(255,255,255,.3);padding-top:16px">Nothing picked yet. That is fine. Send us just your dates and we will suggest ideas.</p>
+        </sc-if>
+        <sc-for list="{{chosen}}" as="c" hint-placeholder-count="3">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;border-top:1px solid rgba(255,255,255,.3);padding:9px 0">
+            <div style="min-width:0"><p style="font-size:16.5px;line-height:1.3">{{c.title}}</p><p style="font-size:13.5px;color:#FFF1D6">{{c.meta}}</p></div>
+            <button type="button" aria-label="{{c.removeLabel}}" onClick="{{c.remove}}" style="flex:0 0 auto;width:44px;height:44px;border-radius:50%;border:1.5px solid rgba(255,255,255,.55);background:transparent;color:#FFFFFF;font-size:20px;line-height:1;cursor:pointer">×</button>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div style="position:relative;min-height:480px;background:#222222;overflow:hidden;color:#FFFFFF;display:flex;align-items:center">
+  <dc-import name="Photo" fill="true" src="./assets/b3500f5bc5ff3efeb73bb9d5cf8ce03c.jpg" alt="Stilt fishermen silhouetted against an orange sunset on the Sri Lankan coast" pos="center 40%" hint-size="100%,480px"></dc-import>
+  <div style="position:absolute;left:0;top:0;right:0;bottom:0;background:rgba(0,0,0,.45)"></div>
+  <div class="wrap" style="position:relative;z-index:2;text-align:center;padding-top:72px;padding-bottom:72px;width:100%">
+    <h2 style="font-size:clamp(34px,6vw,60px);font-weight:700;color:#FFFFFF">More than a match</h2>
+    <p class="script" style="font-size:clamp(46px,8vw,86px);line-height:1.1;margin-top:4px">Sri Lanka</p>
+    <p style="font-size:18px;max-width:600px;margin:18px auto 0;color:#F2F2EC">The matches are why you come. The island is why you remember it. Add as much of it as you like.</p>
+    <div style="margin-top:30px"><a class="btn btn-w" href="#places">Browse places</a></div>
+  </div>
+</div>
+
+<div id="places" style="background:#FFFFFF;padding-top:88px;padding-bottom:88px">
+  <div class="wrap">
+    <div style="text-align:center">
+      <p class="script" style="font-size:clamp(44px,7vw,68px);color:#8D153A;line-height:1.1">A whole island</p>
+      <h2 style="font-size:clamp(28px,4vw,40px);margin-top:6px">Where would you like to go?</h2>
+      <p style="font-size:17px;max-width:640px;margin:16px auto 0;color:#4A4A4A">These are examples, not a checklist. Pick a region and we'll suggest what fits your days, or name a place and we'll find a way there.</p>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(310px,100%),1fr));gap:30px;margin-top:52px">
+      <div style="background:#FFFFFF;box-shadow:0 2px 12px rgba(0,0,0,.14)">
+        <dc-import name="Photo" src="./assets/862ab91fa5cd6fa13023437d86edcf18.jpg" alt="Sigiriya rock fortress rising above green ruins" ratio="4/3" pos="center 35%" hint-size="100%,240px"></dc-import>
+        <div style="padding:22px 24px 26px">
+          <h3 style="font-size:23px">Cultural triangle</h3>
+          <p style="font-size:15px;color:#4A4A4A;margin-top:4px;font-style:italic">Ancient cities, rock fortresses and cave temples.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:16px"><span class="chip">Sigiriya</span><span class="chip">Dambulla</span><span class="chip">Polonnaruwa</span><span class="chip">Anuradhapura</span><span class="chip">Mihintale</span></div>
+        </div>
+      </div>
+      <div style="background:#FFFFFF;box-shadow:0 2px 12px rgba(0,0,0,.14)">
+        <dc-import name="Photo" src="./assets/d776d5ff416208af0d6b15cc917edd0d.jpg" alt="The Temple of the Tooth in Kandy lit at dusk" ratio="4/3" pos="60% center" hint-size="100%,240px"></dc-import>
+        <div style="padding:22px 24px 26px">
+          <h3 style="font-size:23px">Kandy and hill country</h3>
+          <p style="font-size:15px;color:#4A4A4A;margin-top:4px;font-style:italic">Temples, tea country, trains and cool air.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:16px"><span class="chip">Kandy</span><span class="chip">Temple of the Tooth</span><span class="chip">Peradeniya Gardens</span><span class="chip">Nuwara Eliya</span><span class="chip">Ella</span><span class="chip">Horton Plains</span><span class="chip">Adam's Peak</span></div>
+        </div>
+      </div>
+      <div style="background:#FFFFFF;box-shadow:0 2px 12px rgba(0,0,0,.14)">
+        <dc-import name="Photo" src="./assets/ac7e364a0bb7b542f023192be3010a1d.jpg" alt="Colombo skyline at night with the Lotus Tower lit up" ratio="4/3" pos="center 55%" hint-size="100%,240px"></dc-import>
+        <div style="padding:22px 24px 26px">
+          <h3 style="font-size:23px">Colombo and west coast</h3>
+          <p style="font-size:15px;color:#4A4A4A;margin-top:4px;font-style:italic">The city, its markets and the nearest beaches.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:16px"><span class="chip">Colombo</span><span class="chip">Galle Face Green</span><span class="chip">Pettah market</span><span class="chip">Negombo</span><span class="chip">Bentota</span></div>
+        </div>
+      </div>
+      <div style="background:#FFFFFF;box-shadow:0 2px 12px rgba(0,0,0,.14)">
+        <dc-import name="Photo" src="./assets/ea7151f5fe55d993a3cb9127116ebba1.jpg" alt="Sunset over the ramparts of Galle Fort" ratio="4/3" pos="center 45%" hint-size="100%,240px"></dc-import>
+        <div style="padding:22px 24px 26px">
+          <h3 style="font-size:23px">South coast</h3>
+          <p style="font-size:15px;color:#4A4A4A;margin-top:4px;font-style:italic">Old forts, surf beaches and slow days by the sea.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:16px"><span class="chip">Galle Fort</span><span class="chip">Unawatuna</span><span class="chip">Hikkaduwa</span><span class="chip">Mirissa</span><span class="chip">Tangalle</span></div>
+        </div>
+      </div>
+      <div style="background:#FFFFFF;box-shadow:0 2px 12px rgba(0,0,0,.14)">
+        <dc-import name="Photo" src="" alt="" ratio="4/3" hint-size="100%,240px"></dc-import>
+        <div style="padding:22px 24px 26px">
+          <h3 style="font-size:23px">East coast and north</h3>
+          <p style="font-size:15px;color:#4A4A4A;margin-top:4px;font-style:italic">Quiet beaches, surf and a different culture in the north.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:16px"><span class="chip">Trincomalee</span><span class="chip">Pasikudah</span><span class="chip">Arugam Bay</span><span class="chip">Jaffna</span></div>
+        </div>
+      </div>
+      <div style="background:#FFFFFF;box-shadow:0 2px 12px rgba(0,0,0,.14)">
+        <dc-import name="Photo" src="./assets/90334307988602567782d385b46970e9.jpg" alt="Spotted deer drinking at a waterhole beside egrets" ratio="4/3" pos="center 62%" hint-size="100%,240px"></dc-import>
+        <div style="padding:22px 24px 26px">
+          <h3 style="font-size:23px">Wildlife parks</h3>
+          <p style="font-size:15px;color:#4A4A4A;margin-top:4px;font-style:italic">Safaris for elephants, leopards and birds.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:16px"><span class="chip">Yala</span><span class="chip">Udawalawe</span><span class="chip">Wilpattu</span><span class="chip">Minneriya</span></div>
+        </div>
+      </div>
+    </div>
+    <div style="margin-top:32px;background:#2A2A2A;color:#FFFFFF;padding:28px 32px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 28px">
+      <div><h3 style="font-size:24px;color:#FFFFFF">Somewhere not listed?</h3><p style="font-size:16px;color:#E4E4DC;margin-top:4px">Tell us where you'd like to go. We plan anywhere on the island.</p></div>
+      <a class="btn btn-g" href="#enquire">Ask us</a>
+    </div>
+  </div>
+</div>
+
+<div id="leadership" style="background:#232323;color:#FFFFFF;padding-top:80px;padding-bottom:80px">
+  <div class="wrap" style="display:flex;flex-wrap:wrap;gap:40px 56px;align-items:center">
+    <div style="flex:1 1 440px;min-width:0">
+      <dc-import name="Photo" src="./assets/bd876a5782e6303beee25b569a0c5a97.jpg" alt="Two young people abseiling down a tower against a blue sky" ratio="3/2" pos="55% center" hint-size="100%,330px"></dc-import>
+    </div>
+    <div style="flex:1 1 420px;min-width:0">
+      <p class="script" style="font-size:clamp(50px,8vw,84px);line-height:1.05;color:#FFBE29">Leadership</p>
+      <h2 style="font-size:clamp(26px,3.6vw,38px);color:#FFFFFF;margin-top:6px">A rare programme for your team</h2>
+      <p style="font-size:17px;margin-top:18px;color:#E4E4DC">Build trust, communication and courage through a multi-day programme led by trained instructors, planned around your group's goals and your days.</p>
+      <p style="display:inline-block;margin-top:18px;padding:6px 14px;border:1.5px solid #FFBE29;font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.1em;font-size:13px;color:#FFBE29">Subject to approval and availability</p>
+      <div style="margin-top:26px"><a class="btn btn-g" href="#build">Add to my wishlist</a></div>
+    </div>
+  </div>
+</div>
+
+<div id="safety" style="background:#00534E;color:#FFFFFF;padding-top:88px;padding-bottom:88px">
+  <div class="wrap">
+    <div style="text-align:center">
+      <p class="script" style="font-size:clamp(44px,7vw,68px);line-height:1.1;color:#FFF1D6">Peace of mind</p>
+      <h2 style="font-size:clamp(28px,4vw,40px);margin-top:6px;color:#FFFFFF">Safety and trust</h2>
+      <p style="font-size:17px;max-width:640px;margin:16px auto 0;color:#FFF1D6">Parents and school boards ask this first. Every trip is run to the same standard, written down and shared with you before you pay a deposit.</p>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:30px 34px;margin-top:52px">
+      <div style="border-top:3px solid #EB7400;padding-top:16px"><h3 style="font-size:21px;color:#FFFFFF">Insurance</h3><p style="margin-top:6px;color:#FFF1D6;font-size:16px">Travel and medical cover arranged for every traveller.</p></div>
+      <div style="border-top:3px solid #EB7400;padding-top:16px"><h3 style="font-size:21px;color:#FFFFFF">Medical support</h3><p style="margin-top:6px;color:#FFF1D6;font-size:16px">Trained first aid on trip, and hospitals and physios identified before you land.</p></div>
+      <div style="border-top:3px solid #EB7400;padding-top:16px"><h3 style="font-size:21px;color:#FFFFFF">Child protection</h3><p style="margin-top:6px;color:#FFF1D6;font-size:16px">A written safeguarding policy and vetted staff for every youth trip.</p></div>
+      <div style="border-top:3px solid #EB7400;padding-top:16px"><h3 style="font-size:21px;color:#FFFFFF">Vetted partners</h3><p style="margin-top:6px;color:#FFF1D6;font-size:16px">Hotels, drivers and guides checked and used by us repeatedly.</p></div>
+      <div style="border-top:3px solid #EB7400;padding-top:16px"><h3 style="font-size:21px;color:#FFFFFF">Tour manager</h3><p style="margin-top:6px;color:#FFF1D6;font-size:16px">One named person with your group from arrival to departure, reachable around the clock.</p></div>
+      <div style="border-top:3px solid #EB7400;padding-top:16px"><h3 style="font-size:21px;color:#FFFFFF">Food and hygiene</h3><p style="margin-top:6px;color:#FFF1D6;font-size:16px">Dietary needs collected in advance and meals chosen with your group in mind.</p></div>
+    </div>
+  </div>
+</div>
+
+<div id="pricing" style="background:#FFFFFF;padding-top:88px;padding-bottom:88px">
+  <div class="wrap">
+    <div style="text-align:center">
+      <p class="script" style="font-size:clamp(44px,7vw,68px);color:#8D153A;line-height:1.1">Simple pricing</p>
+      <h2 style="font-size:clamp(26px,3.8vw,38px);margin-top:6px">You pay for your days and your choices</h2>
+      <p style="font-size:17px;max-width:600px;margin:16px auto 0;color:#4A4A4A">Flights are not included. Your quote lists every line, so you can see what each choice adds.</p>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:26px;margin-top:48px">
+      <div style="flex:1 1 280px;min-width:0;padding:32px 28px;box-shadow:0 2px 12px rgba(0,0,0,.14)">
+        <p style="font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.12em;font-size:13.5px;color:#8D153A">1. Your stay</p>
+        <p style="margin-top:12px;font-family:'Oswald',sans-serif;text-transform:uppercase;font-size:30px;font-weight:600;line-height:1.1">From [YOUR PRICE]</p>
+        <p style="font-size:14px;color:#4A4A4A;font-style:italic">per person, per day</p>
+        <p style="margin-top:16px;font-size:16px;color:#3A3A3A">Hotel, meals, transport and your tour manager, for as many days as you choose.</p>
+      </div>
+      <div style="flex:1 1 280px;min-width:0;padding:32px 28px;background:#00534E;color:#FFFFFF;box-shadow:0 2px 12px rgba(0,0,0,.2)">
+        <p style="font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.12em;font-size:13.5px;color:#FFBE29">2. Your experiences</p>
+        <p style="margin-top:12px;font-family:'Oswald',sans-serif;text-transform:uppercase;font-size:30px;font-weight:600;line-height:1.1">Priced one by one</p>
+        <p style="font-size:14px;color:#FFF1D6;font-style:italic">added only if you choose them</p>
+        <p style="margin-top:16px;font-size:16px;color:#FFF1D6">A match, a safari, a spa day or a leadership programme each carry their own price, so you see what each one adds.</p>
+      </div>
+      <div style="flex:1 1 280px;min-width:0;padding:32px 28px;box-shadow:0 2px 12px rgba(0,0,0,.14)">
+        <p style="font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.12em;font-size:13.5px;color:#8D153A">3. Your group</p>
+        <p style="margin-top:12px;font-family:'Oswald',sans-serif;text-transform:uppercase;font-size:30px;font-weight:600;line-height:1.1">Quoted for you</p>
+        <p style="font-size:14px;color:#4A4A4A;font-style:italic">size and season can change rates</p>
+        <p style="margin-top:16px;font-size:16px;color:#3A3A3A">Tell us your numbers and dates. We reply with an itemised quote and a draft plan.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div style="background:#F3F2ED;padding-top:88px;padding-bottom:88px">
+  <div class="wrap">
+    <div style="text-align:center">
+      <p class="script" style="font-size:clamp(44px,7vw,68px);color:#8D153A;line-height:1.1">Good to know</p>
+      <h2 style="font-size:clamp(28px,4vw,40px);margin-top:6px">Common questions</h2>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(400px,100%),1fr));gap:26px;margin-top:48px">
+      <div class="qa"><h3 style="font-size:19px;color:#00534E">Is the wishlist a booking?</h3><p style="font-size:16px;margin-top:8px;color:#3A3A3A">No. It simply tells us what you like. We reply with a realistic plan and a quote, talk it through with you, and only then ask for a deposit.</p></div>
+      <div class="qa"><h3 style="font-size:19px;color:#00534E">How long can we stay?</h3><p style="font-size:16px;margin-top:8px;color:#3A3A3A">As long or as short as you like: a long weekend, two weeks or a month. Days you leave open are yours, and we never push extras.</p></div>
+      <div class="qa"><h3 style="font-size:19px;color:#00534E">What if we choose too much?</h3><p style="font-size:16px;margin-top:8px;color:#3A3A3A">We will tell you. Travel between regions takes time, so if two choices don't fit in one day we'll suggest a better order or a calmer mix.</p></div>
+      <div class="qa"><h3 style="font-size:19px;color:#00534E">Do you only take sports teams?</h3><p style="font-size:16px;margin-top:8px;color:#3A3A3A">Teams and groups are our speciality, but we also plan trips for solo travellers, couples, families and companies from the same menu.</p></div>
+      <div class="qa"><h3 style="font-size:19px;color:#00534E">When is the best time to travel?</h3><p style="font-size:16px;margin-top:8px;color:#3A3A3A">December to March is the main season on the west and south coasts and in Colombo. We can plan other months too, and we'll be honest about where rain may affect plans.</p></div>
+      <div class="qa"><h3 style="font-size:19px;color:#00534E">Do we need visas?</h3><p style="font-size:16px;margin-top:8px;color:#3A3A3A">Most visitors need an Electronic Travel Authorisation before travel. Requirements depend on your passports, so we send a checklist and help your team manager through it.</p></div>
+    </div>
+  </div>
+</div>
+
+<div style="background:#FFFFFF;padding-top:72px;padding-bottom:72px">
+  <div class="wrap">
+    <h2 style="font-size:clamp(24px,3.4vw,32px);text-align:center">Moments from the island</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:14px;margin-top:34px">
+      <dc-import name="Photo" src="./assets/13dd80111eed364b834b0c693779d97f.jpg" alt="A cricket coach and young players lined up at the stumps" ratio="1/1" pos="40% center" hint-size="100%,190px"></dc-import>
+      <dc-import name="Photo" src="./assets/9e6df33596b1ea6c896b43bc6921cee7.jpg" alt="Yoga class on a seaside terrace at sunrise" ratio="1/1" pos="center 60%" hint-size="100%,190px"></dc-import>
+      <dc-import name="Photo" src="./assets/d8f74abc0ff0837bcd0d3ac0e85db857.jpg" alt="A blue train crossing a stone viaduct through misty hills" ratio="1/1" pos="55% center" hint-size="100%,190px"></dc-import>
+      <dc-import name="Photo" src="./assets/f7b6af63eef650ddc95da03db36f6964.jpg" alt="Two elephants meeting in a lake at sunset" ratio="1/1" pos="55% center" hint-size="100%,190px"></dc-import>
+      <dc-import name="Photo" src="./assets/b392bb5661fadcdfbd392381678df7db.jpg" alt="Ayurvedic foot massage treatment in an open pavilion" ratio="1/1" pos="center" hint-size="100%,190px"></dc-import>
+    </div>
+  </div>
+</div>
+
+<div id="enquire" style="background:#8D153A;color:#FFFFFF;padding-top:88px;padding-bottom:96px">
+  <div class="wrap">
+    <div style="display:flex;flex-wrap:wrap;gap:44px;align-items:flex-start">
+      <div style="flex:1 1 340px;min-width:0">
+        <p class="script" style="font-size:clamp(46px,7vw,72px);line-height:1.1;color:#FFF1D6">Say hello</p>
+        <h2 style="font-size:clamp(28px,4vw,40px);color:#FFFFFF;margin-top:6px">Tell us who is coming</h2>
+        <p style="font-size:17px;margin-top:16px;max-width:420px;color:#FFF1D6">Two minutes to fill in. We reply with a draft plan and a quote within two working days.</p>
+        <p style="margin-top:28px;font-size:17px;line-height:1.9;color:#FFFFFF">WhatsApp: [YOUR NUMBER]<br>Email: [YOUR EMAIL]</p>
+      </div>
+      <form style="flex:1 1 440px;min-width:0;background:#FFFFFF;color:#2B2B2B;padding:32px 30px;display:flex;flex-direction:column;gap:18px;box-shadow:0 6px 18px rgba(0,0,0,.3)" action="#" method="post">
+        <div style="display:flex;flex-wrap:wrap;gap:18px">
+          <div style="flex:1 1 190px;min-width:0"><label for="team">Team, school or your name</label><input id="team" name="team" type="text" autocomplete="organization"></div>
+          <div style="flex:1 1 190px;min-width:0"><label for="country">Home country</label><input id="country" name="country" type="text" autocomplete="country-name"></div>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:18px">
+          <div style="flex:1 1 190px;min-width:0"><label for="who">Travelling as</label><select id="who" name="who"><option>Sports team or club</option><option>School or university</option><option>Company or group</option><option>Family</option><option>Couple</option><option>Solo traveller</option></select></div>
+          <div style="flex:1 1 190px;min-width:0"><label for="sport">Sport (if any)</label><select id="sport" name="sport"><option>None</option><option>Cricket</option><option>Volleyball</option><option>Rugby</option><option>Football</option><option>Other</option></select></div>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:18px">
+          <div style="flex:1 1 190px;min-width:0"><label for="size">Number of travellers</label><input id="size" name="size" type="number" min="1" inputmode="numeric"></div>
+          <div style="flex:1 1 190px;min-width:0"><label for="month">Preferred dates or month</label><input id="month" name="month" type="text" placeholder="e.g. February"></div>
+        </div>
+        <div><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email"></div>
+        <div><label for="mytrip">Your wishlist (from the section above)</label><input id="mytrip" name="mytrip" type="text" readonly="" value="{{summaryLine}}"></div>
+        <div><label for="notes">Anything we should know?</label><textarea id="notes" name="notes"></textarea></div>
+        <div><button class="btn btn-g" type="submit" style="width:100%;min-height:52px">Send my enquiry</button></div>
+      </form>
+    </div>
+  </div>
+</div>
+
+<div style="background:#1E1E1E;color:#E4E4DC;padding-top:56px;padding-bottom:40px">
+  <div class="wrap" style="display:flex;flex-wrap:wrap;gap:32px 56px;justify-content:space-between">
+    <div style="flex:1 1 260px;min-width:0">
+      <p style="font-family:'Oswald',sans-serif;font-weight:700;font-size:26px;letter-spacing:.06em;text-transform:uppercase;color:#FFFFFF">Island XI</p>
+      <p style="font-family:'Oswald',sans-serif;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#FFBE29;margin-top:2px">Tours in Sri Lanka</p>
+      <p style="font-size:15px;margin-top:14px;max-width:300px">Tailor-made tours for teams, schools and groups. Solo travellers and couples welcome.</p>
+    </div>
+    <div style="flex:0 1 200px;min-width:0">
+      <h4 style="font-size:16px;letter-spacing:.12em;color:#FFFFFF">Explore</h4>
+      <p style="font-size:15px;margin-top:10px;line-height:2"><a href="#build" style="text-decoration:none">Wishlist</a><br><a href="#places" style="text-decoration:none">Places</a><br><a href="#leadership" style="text-decoration:none">Leadership</a><br><a href="#safety" style="text-decoration:none">Safety</a></p>
+    </div>
+    <div style="flex:0 1 280px;min-width:0">
+      <h4 style="font-size:16px;letter-spacing:.12em;color:#FFFFFF">Contact</h4>
+      <p style="font-size:15px;margin-top:10px;line-height:1.9">[YOUR ADDRESS], Colombo<br>[YOUR EMAIL]<br>[YOUR PHONE]<br>[TOUR OPERATOR LICENCE NO.]</p>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1360,"height":9400}}'>
+class Component extends DCLogic {
+  constructor(...args) {
+    super(...args);
+    this.state = { days: 10, hero: 0, picked: { match1: true, ayurveda: true, sigiriya: true } };
+    this.heroTimer = setInterval(() => {
+      this.setState({ hero: (this.state.hero + 1) % 3 });
+    }, 5000);
+  }
+
+  componentWillUnmount() {
+    clearInterval(this.heroTimer);
+  }
+
+  renderVals() {
+    const P = {
+      sigiriya: './assets/862ab91fa5cd6fa13023437d86edcf18.jpg',
+      spa: './assets/828acc70459fe23742baec5d79945b61.jpg',
+      yoga: './assets/9e6df33596b1ea6c896b43bc6921cee7.jpg',
+      herbal: './assets/c4f4eb0c2bd5db2774f939ed23543a73.jpg',
+      leadership: './assets/bd876a5782e6303beee25b569a0c5a97.jpg',
+      massage: './assets/b392bb5661fadcdfbd392381678df7db.jpg',
+      train: './assets/d8f74abc0ff0837bcd0d3ac0e85db857.jpg',
+      park: './assets/90334307988602567782d385b46970e9.jpg',
+      temple: './assets/d776d5ff416208af0d6b15cc917edd0d.jpg',
+      ground: './assets/3f82a673f87e886ba59521cd74f749b2.jpg',
+      tourney: './assets/84ee07c3fdbd79c176344e42d868c881.jpg',
+      coaching: './assets/13dd80111eed364b834b0c693779d97f.jpg',
+      match: './assets/7d9a84a684af32bfcc6a2312abaf048c.jpg',
+      elephants: './assets/f7b6af63eef650ddc95da03db36f6964.jpg'
+    };
+    const CATS = [
+      { id: 'play', script: 'Play', caps: 'with local teams', blurb: 'Matches, clinics and tournaments against local sides of your level.' },
+      { id: 'explore', script: 'Explore', caps: 'the island', blurb: 'Heritage, wildlife and the hill-country road.' },
+      { id: 'restore', script: 'Restore', caps: 'body and mind', blurb: 'Massage, yoga and a slow day by the sea.' },
+      { id: 'grow', script: 'Grow', caps: 'as a team', blurb: 'Leadership and team challenges that bring a squad closer.' },
+      { id: 'taste', script: 'Taste', caps: 'and live local', blurb: 'Cooking, markets and a night in a village home.' }
+    ];
+    const ITEMS = [
+      { id: 'match1', cat: 'play', h: 1, photo: P.match, pos: '38% center', region: null, title: 'Practice match', blurb: 'A fixture against a local side of your level.' },
+      { id: 'clinic', cat: 'play', h: 1, photo: P.coaching, pos: '40% center', region: null, title: 'Coaching clinic', blurb: 'A session with local coaches, then a swap.' },
+      { id: 'tourney', cat: 'play', h: 2, photo: P.tourney, pos: 'center', region: null, title: 'Mini tournament', blurb: 'Several local teams, one day of matches.' },
+      { id: 'ground', cat: 'play', h: 1, photo: P.ground, pos: 'center', region: 'Galle', title: 'Famous ground visit', blurb: 'A behind-the-scenes tour of a well-known ground.' },
+      { id: 'sigiriya', cat: 'explore', h: 2, photo: P.sigiriya, pos: 'center 40%', region: 'Cultural triangle', title: 'Sigiriya and Dambulla', blurb: 'Climb the Lion Rock fortress and see the cave temples.' },
+      { id: 'kandy', cat: 'explore', h: 2, photo: P.temple, pos: '62% center', region: 'Hill country', title: 'Kandy and the Temple of the Tooth', blurb: 'Temple, gardens and the hill-country road.' },
+      { id: 'safari', cat: 'explore', h: 2, photo: P.park, pos: 'center 60%', region: 'Wildlife parks', title: 'National park safari', blurb: 'Jeep safari for elephants, birds and, with luck, leopards.' },
+      { id: 'train', cat: 'explore', h: 2, photo: P.train, pos: '58% center', region: 'Hill country', title: 'Tea country and train ride', blurb: 'Rolling estates and a famous railway line.' },
+      { id: 'ayurveda', cat: 'restore', h: 1, photo: P.massage, pos: 'center', region: null, title: 'Ayurvedic massage', blurb: 'Traditional treatment for tired muscles.' },
+      { id: 'spa', cat: 'restore', h: 2, photo: P.spa, pos: 'center 55%', region: 'The coast', title: 'Spa and beach day', blurb: 'Treatments, swimming and nothing scheduled.' },
+      { id: 'yoga', cat: 'restore', h: 1, photo: P.yoga, pos: 'center 60%', region: null, title: 'Sunrise yoga', blurb: 'A gentle morning session before breakfast.' },
+      { id: 'herbal', cat: 'restore', h: 1, photo: P.herbal, pos: '32% center', region: null, title: 'Spice and herbal garden visit', blurb: 'See where Ayurvedic ingredients and spices grow.' },
+      { id: 'lead', cat: 'grow', h: 4, photo: P.leadership, pos: '55% center', region: null, title: 'Leadership programme', blurb: 'A multi-day programme with trained instructors. Subject to approval.' },
+      { id: 'challenge', cat: 'grow', h: 2, photo: '', pos: 'center', region: null, title: 'Team challenge day', blurb: 'Outdoor tasks that build trust and communication.' },
+      { id: 'volunteer', cat: 'grow', h: 2, photo: '', pos: 'center', region: null, title: 'Community volunteering', blurb: 'A day of useful work with a local community.' },
+      { id: 'qa', cat: 'grow', h: 1, photo: '', pos: 'center', region: null, title: 'Talk with local coaches', blurb: 'An open conversation about sport and life here.' },
+      { id: 'cook', cat: 'taste', h: 1, photo: '', pos: 'center', region: null, title: 'Cooking class', blurb: 'Cook a Sri Lankan meal, then eat it.' },
+      { id: 'market', cat: 'taste', h: 1, photo: '', pos: 'center', region: 'Colombo', title: 'Market and street-food walk', blurb: 'A guided tasting through a busy market.' },
+      { id: 'village', cat: 'taste', h: 2, photo: '', pos: 'center', region: null, title: 'Village stay', blurb: 'A night with a local family and a home-cooked dinner.' },
+      { id: 'bbq', cat: 'taste', h: 1, photo: '', pos: 'center', region: 'The coast', title: 'Beach barbecue', blurb: 'A team dinner on the sand.' }
+    ];
+    const HERO = [
+      { src: P.elephants, alt: 'Two elephants meeting in a lake at sunset' },
+      { src: P.train, alt: 'A blue train crossing a stone viaduct through misty hills' },
+      { src: P.ground, alt: 'Aerial view of the Galle cricket ground beside the old fort at sunset' }
+    ];
+    const st = this.state;
+    const label = (h) => (h === 1 ? 'About half a day' : h === 2 ? 'About a day' : 'About ' + (h / 2) + ' days');
+    const metaOf = (i) => label(i.h) + (i.region ? ' · ' + i.region : '');
+
+    const setDays = (n) => this.setState({ days: Math.max(1, Math.min(60, n)) });
+    const toggle = (id) => {
+      const p = Object.assign({}, this.state.picked);
+      if (p[id]) { delete p[id]; } else { p[id] = true; }
+      this.setState({ picked: p });
+    };
+
+    const presets = [
+      { label: 'Long weekend', n: 3 },
+      { label: 'A week', n: 7 },
+      { label: 'Two weeks', n: 14 },
+      { label: 'A month', n: 30 }
+    ].map((p) => ({
+      label: p.label,
+      go: () => setDays(p.n),
+      bg: st.days === p.n ? '#2B2B2B' : '#FFFFFF',
+      color: st.days === p.n ? '#FFFFFF' : '#2B2B2B'
+    }));
+
+    const dots = HERO.map((h, idx) => ({
+      label: 'Show picture ' + (idx + 1),
+      pressed: st.hero === idx ? 'true' : 'false',
+      bg: st.hero === idx ? '#FFFFFF' : 'transparent',
+      go: () => this.setState({ hero: idx })
+    }));
+
+    const rows = CATS.map((c, ci) => {
+      const catItems = ITEMS.filter((i) => i.cat === c.id);
+      const n = catItems.filter((i) => st.picked[i.id]).length;
+      return {
+        script: c.script,
+        caps: c.caps,
+        blurb: c.blurb,
+        bg: ci % 2 === 0 ? '#FFFFFF' : '#F3F2ED',
+        pickedText: n === 0 ? '' : n + (n === 1 ? ' picked' : ' picked'),
+        items: catItems.map((i) => {
+          const on = !!st.picked[i.id];
+          return {
+            title: i.title,
+            blurb: i.blurb,
+            meta: metaOf(i),
+            photo: i.photo,
+            pos: i.pos,
+            selected: on,
+            pressed: on ? 'true' : 'false',
+            dot: on ? '#FFBE29' : 'rgba(0,0,0,0.55)',
+            toggle: () => toggle(i.id)
+          };
+        })
+      };
+    });
+
+    const pickedItems = ITEMS.filter((i) => st.picked[i.id]);
+    const halves = pickedItems.reduce((s, i) => s + i.h, 0);
+    const used = halves / 2;
+    const over = used > st.days;
+    const regions = {};
+    pickedItems.forEach((i) => { if (i.region) { regions[i.region] = true; } });
+    const regionCount = Object.keys(regions).length;
+    let noteText = '';
+    if (over) {
+      noteText = 'That is quite a lot for ' + st.days + (st.days === 1 ? ' day' : ' days') + '. No problem. We will talk it through and suggest what fits.';
+    } else if (regionCount >= 3) {
+      noteText = 'Your picks are in ' + regionCount + ' different areas. Roads here are slow, so we will suggest an order that does not rush you.';
+    }
+    const chosen = pickedItems.map((i) => ({
+      title: i.title,
+      meta: metaOf(i),
+      removeLabel: 'Remove ' + i.title,
+      remove: () => toggle(i.id)
+    }));
+    const n = pickedItems.length;
+
+    return {
+      days: st.days,
+      dayWord: st.days === 1 ? 'day' : 'days',
+      dec: () => setDays(this.state.days - 1),
+      inc: () => setDays(this.state.days + 1),
+      heroSrc: HERO[st.hero].src,
+      heroAlt: HERO[st.hero].alt,
+      dots: dots,
+      presets: presets,
+      rows: rows,
+      chosen: chosen,
+      empty: n === 0,
+      hasNote: noteText !== '',
+      noteText: noteText,
+      countText: n === 0 ? 'Nothing picked yet' : n + (n === 1 ? ' idea picked' : ' ideas picked'),
+      summaryLine: 'Roughly ' + st.days + (st.days === 1 ? ' day: ' : ' days: ') + (n ? pickedItems.map((i) => i.title).join(', ') : 'no ideas picked yet')
+    };
+  }
+}
+</script>
+</body>
+</html>
